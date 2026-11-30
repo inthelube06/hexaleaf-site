@@ -1,0 +1,13 @@
+{
+  "applinks": {
+    "details": [
+      {
+        "appIDs": ["X3MM64ZZA8.com.travisporter.studybible"],
+        "components": [
+          { "/": "/v", "comment": "Shared passage page" },
+          { "/": "/v/*", "comment": "Shared passages, e.g. /v/?r=JHN.3.16-18" }
+        ]
+      }
+    ]
+  }
+}
